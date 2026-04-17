@@ -17,7 +17,7 @@ export function Navbar() {
                 <span className="text-primary-foreground font-bold text-lg lg:text-xl">D</span>
               </div>
               <div className="flex flex-col">
-                <span className="font-bold text-sm lg:text-lg text-foreground leading-tight">Dhanalakshmi</span>
+                <span className="font-bold text-sm lg:text-lg text-foreground leading-tight">ProStore</span>
                 <span className="text-xs text-muted-foreground leading-tight">Food Products</span>
               </div>
             </Link>

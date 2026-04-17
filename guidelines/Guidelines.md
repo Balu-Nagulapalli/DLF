@@ -1,4 +1,61 @@
-**Add your own guidelines here**
+# ProStore E-Commerce Platform - Development Guidelines
+
+## General Guidelines
+
+### Code Structure
+* Only use absolute positioning when necessary. Opt for responsive and well-structured layouts that use flexbox and grid by default
+* Refactor code as you go to keep code clean and maintainable
+* Keep file sizes small and put helper functions and components in their own files
+* Use meaningful variable and function names that clearly describe their purpose
+
+### Component Architecture
+* Follow React best practices and hooks patterns
+* Keep components focused on a single responsibility
+* Use TypeScript for type safety and better developer experience
+
+## Design System Guidelines
+
+### Typography
+* Use a base font-size of 14px for body text
+* Maintain consistent heading hierarchy throughout the application
+* Date formats should always be in the format "Jun 10" for readability
+
+### Navigation
+* The bottom toolbar should only ever have a maximum of 4 items
+* Never use the floating action button with the bottom toolbar
+* Ensure clear navigation paths for user journeys
+
+### Components
+* Chips should always come in sets of 3 or more
+* Don't use a dropdown if there are 2 or fewer options
+* Use the shadcn/ui component library as the foundation for all UI elements
+
+## Button Component Guidelines
+
+### Primary Button
+* Purpose: Used for the main action in a section or page
+* Visual Style: Bold, filled with the primary brand color
+* Usage: One primary button per section to guide users toward the most important action
+
+### Secondary Button
+* Purpose: Used for alternative or supporting actions
+* Visual Style: Outlined with the primary color, transparent background
+* Usage: Can appear alongside a primary button for less important actions
+
+### Tertiary Button
+* Purpose: Used for the least important actions
+* Visual Style: Text-only with no border, using primary color
+* Usage: For actions that should be available but not emphasized
+
+## Performance Standards
+* Optimize images using the ImageWithFallback component
+* Minimize bundle size by tree-shaking unused dependencies
+* Implement lazy loading for routes and components where appropriate
+
+## Testing & Quality
+* Write meaningful tests for critical user journeys
+* Ensure responsive design works across all device sizes
+* Regular code reviews to maintain code quality
 <!--
 
 System Guidelines

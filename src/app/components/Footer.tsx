@@ -13,7 +13,7 @@ export function Footer() {
                 <span className="text-accent-foreground font-bold text-lg">D</span>
               </div>
               <div className="flex flex-col">
-                <span className="font-bold text-base leading-tight">Dhanalakshmi</span>
+                <span className="font-bold text-base leading-tight">ProStore</span>
                 <span className="text-xs text-primary-foreground/80 leading-tight">Food Products</span>
               </div>
             </div>
@@ -111,7 +111,7 @@ export function Footer() {
               </li>
               <li className="flex items-start">
                 <Mail className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" />
-                <span>info@dhanalakshmifood.com</span>
+                <span>info@prostore.com</span>
               </li>
               <li className="flex items-start">
                 <MapPin className="w-4 h-4 mr-2 mt-0.5 flex-shrink-0" />
@@ -123,7 +123,7 @@ export function Footer() {
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-6 text-center">
           <p className="text-sm text-primary-foreground/70">
-            © 2026 Dhanalakshmi Food Products. All rights reserved. Made with ❤️ in India.
+            © 2026 Lakshmi Food Products. All rights reserved.
           </p>
         </div>
       </div>

@@ -1,7 +1,7 @@
 
-  # E-commerce website for Dhanalakshmi
+  # ProStore E-Commerce Platform
 
-  This is a code bundle for E-commerce website for Dhanalakshmi. The original project is available at https://www.figma.com/design/0TZFv9aSnjrIp1vUISRe7H/E-commerce-website-for-Dhanalakshmi.
+  A modern e-commerce platform built with React and TypeScript, featuring a responsive design and seamless user experience.
 
   ## Running the code
 
